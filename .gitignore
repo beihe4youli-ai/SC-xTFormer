@@ -1,0 +1,25 @@
+# Python
+code/__pycache__/
+*.pyc
+.venv/
+
+# Dataset
+processed_data/
+*.csv
+dataset/
+
+# code
+code/
+compare_dataset_csv.py
+configs/
+
+# Results
+result/
+
+# Logs
+log/
+*.err
+*.out
+
+run_data.sh
+uv
