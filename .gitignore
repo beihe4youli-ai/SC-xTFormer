@@ -9,8 +9,8 @@ processed_data/
 dataset/
 
 # code
-code/
-compare_dataset_csv.py
+code/compare_dataset_csv.py
+code/compute_team_correlation.py
 configs/
 
 # Results
